@@ -28,31 +28,13 @@ class Calculadora
             switch (opcion)
             {
                 case "1":
-                    resultado = num1 + num2;
-                    Console.WriteLine($"Resultado de la suma: {resultado}");
-                    break;
+                    
                 case "2":
-                    resultado = num1 - num2;
-                    Console.WriteLine($"Resultado de la resta: {resultado}");
-                    break;
+                    
                 case "3":
-                    resultado = num1 * num2;
-                    Console.WriteLine($"Resultado de la multiplicación: {resultado}");
-                    break;
+                    
                 case "4":
-                    if (num2 != 0)
-                    {
-                        resultado = num1 / num2;
-                        Console.WriteLine($"Resultado de la división: {resultado}");
-                    }
-                    else
-                    {
-                        Console.WriteLine("Error: No se puede dividir entre cero.");
-                    }
-                    break;
-                default:
-                    Console.WriteLine("Opción inválida. Intente nuevamente.");
-                    break;
+                    
             }
 
             Console.Write("¿Desea continuar? (S/N): ");
