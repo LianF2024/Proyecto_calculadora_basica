@@ -38,7 +38,10 @@ class Calculadora
                     break;
 
                 case "3":
-                    
+                    resultado = num1 * num2;
+                    Console.WriteLine($"Resultado de la multiplicación: {resultado}");
+                    break;
+
                 case "4":
                     
             }
